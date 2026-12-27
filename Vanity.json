@@ -2,7 +2,7 @@
   "Author": "Husk & Bone",
   "Name": "Vanity",
   "InternalName": "Vanity",
-  "AssemblyVersion": "0.2.14.0",
+  "AssemblyVersion": "0.2.15.0",
   "Description": "Each character has a base look and any number of outfits under it. An outfit remembers its clothes (by the mod's name), dyes, colour wheel, body profile and the mod options it wants, and puts all of it on in one click. Your Penumbra collections' own settings are never changed. Works through Penumbra and Glamourer, which both need to be on. /vanity opens it, /vanity quick opens the quick panel.",
   "ApplicableVersion": "any",
   "Tags": [
