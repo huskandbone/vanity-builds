@@ -1,4 +1,4 @@
-# Vanity 0.2.15
+# Vanity 0.2.17
 
 **An early build.** It works, but it's new and changes often. It never changes your saved Glamourer designs or your Penumbra collections' settings.
 
