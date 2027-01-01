@@ -1,4 +1,4 @@
-# Vanity 0.2.17
+# Vanity 0.2.31
 
 **An early build.** It works, but it's new and changes often. It never changes your saved Glamourer designs or your Penumbra collections' settings.
 
@@ -8,9 +8,11 @@ A Dalamud plugin for FINAL FANTASY XIV that keeps your characters and their outf
 
 - **Mod options per outfit.** Each outfit remembers the options of your sculpt, makeup, ears, tail and clothing mods, and puts them on with it. You don't need a copy of a mod or a collection for every look.
 - **Clothes by the mod's name**, not the game item's, with a choice of version when a mod sits on several items.
-- **A colour wheel for every part of an item**: colour, shine, glow and finish. Rows that colour nothing are left out, a button lights a row up on you, and colours drag from one spot to another.
+- **A colour wheel for every part of an item**: colour, shine, glow and finish. Rows that colour nothing are left out, a button lights a row up on you, colours drag from one spot to another, and a row, a part or everything can be reset.
 - **New colours for a mod.** Pick a colour for a bow or ribbon, see it on you as you pick, and add it to the mod as an option.
-- **Nothing changes by accident.** An outfit is locked until you press Edit, and only Save changes it.
+- **Nothing changes by accident.** An outfit is locked until you press Edit, and only Save changes it. You can put other clothes on over it any time, and save them as a new outfit, or over one you already have, if you want to keep them.
+- **Place your facewear**: move, turn and size glasses and clips, whole or piece by piece, for each outfit. The mod stays as it is.
+- **Highlights off for the hair only**, while ears and tail keep theirs.
 - **Import from Glamourer**: brings in the clothes of your saved designs.
 - **A small quick panel** to switch outfits while you play.
 
